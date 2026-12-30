@@ -6,7 +6,7 @@
 <meta name="description" content="Abelien Ajv, développeur web et logiciels au Togo : plateformes web, paiement Mobile Money, logiciels sur ordinateur.">
 <meta property="og:title" content="Abelien Ajv, développeur web et logiciels">
 <meta property="og:description" content="Plateformes web, paiement Mobile Money et logiciels pour les écoles, commerces, clubs et ONG au Togo.">
-<meta property="og:image" content="img/cptec.jpg">
+<meta property="og:image" content="https://abelien-ajv.vercel.app/img/cptec.jpg">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%277%27 fill=%27%231f2a63%27/%3E%3Ctext x=%2716%27 y=%2721%27 font-family=%27Arial%27 font-weight=%27bold%27 font-size=%2713%27 fill=%27white%27 text-anchor=%27middle%27%3EAA%3C/text%3E%3C/svg%3E">
 <title>Abelien Ajv, développeur web et logiciels</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -110,7 +110,7 @@ section.block+section.block{border-top:1px solid var(--line)}
 .w-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
 .status{display:inline-flex;align-items:center;gap:7px;font:600 12.5px/1 var(--f-body);color:var(--live);white-space:nowrap}
 .status::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
-.status.dev{color:var(--muted)}
+.status.wip{color:var(--muted)}
 .work h3{font:800 30px/1.05 var(--f-display);letter-spacing:-.02em;margin:0;color:var(--indigo)}
 .work.feature h3{font-size:clamp(32px,4vw,44px)}
 .work p{margin:0}
@@ -191,8 +191,8 @@ footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
         </div>
       </div>
       <div class="collage" aria-label="Aperçu de trois sites réalisés">
-        <div class="frame f1"><div class="bar"><i></i><i></i><i></i></div><img src="img/abouosse.jpg" alt="Accueil de la billetterie Abou-Ossé" width="1200" height="750"></div>
-        <div class="frame f2"><div class="bar"><i></i><i></i><i></i></div><img src="img/cbk.jpg" alt="Accueil du restaurant CBK" width="1200" height="750"></div>
+        <div class="frame f1"><div class="bar"><i></i><i></i><i></i></div><img src="img/naida.jpg" alt="Accueil de Naida Cosmétique" width="1200" height="750"></div>
+        <div class="frame f2"><div class="bar"><i></i><i></i><i></i></div><img src="img/again.jpg" alt="Accueil d'Again" width="1200" height="750"></div>
         <div class="frame f3"><div class="bar"><i></i><i></i><i></i></div><img src="img/cptec.jpg" alt="Accueil du site CPTEC Business School" width="1200" height="750"></div>
       </div>
     </div>
@@ -202,7 +202,7 @@ footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
     <dl class="in">
       <div><dt>Spécialités</dt><dd>Plateformes web et logiciels</dd></div>
       <div><dt>Paiement</dt><dd>Mobile Money intégré</dd></div>
-      <div><dt>Secteurs</dt><dd>Éducation, commerce, sport, ONG</dd></div>
+      <div><dt>Secteurs</dt><dd>Éducation, commerce, beauté, sport, ONG</dd></div>
       <div><dt>Contact</dt><dd>WhatsApp +228 92 10 66 58</dd></div>
     </dl>
   </div>
@@ -216,7 +216,7 @@ footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
         <article class="svc">
           <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M8 21h8"/></svg></div>
           <h3>Sites et plateformes web</h3>
-          <p>Sites vitrines, espaces membres, billetterie, commande en ligne, outils de gestion avec plusieurs niveaux d'accès.</p>
+          <p>Sites vitrines, boutiques en ligne, espaces membres, billetterie, livraison, outils de gestion avec plusieurs niveaux d'accès.</p>
         </article>
         <article class="svc">
           <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M10 18h4M9 8h6M9 12h4"/></svg></div>
@@ -240,8 +240,8 @@ footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   <section class="block" id="projets">
     <div class="in">
       <span class="label">Projets en service</span>
-      <h2>Des plateformes utilisées chaque jour</h2>
-      <p class="lead">Chaque projet est présenté avec sa page d'accueil réelle.</p>
+      <h2>Des plateformes en ligne aujourd'hui</h2>
+      <p class="lead">Chaque projet est présenté avec une vraie capture, prise en décembre 2026.</p>
 
       <div class="works">
         <article class="work feature">
@@ -260,62 +260,83 @@ footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
           <div class="frame"><div class="bar"><i></i><i></i><i></i></div><img src="img/cptec.jpg" alt="Page d'accueil du site CPTEC Business School" width="1200" height="750" loading="lazy"></div>
         </article>
 
+        <article class="work feature">
+          <div class="w-top"><span class="label">Beauté · Client</span><span class="status">En service</span></div>
+          <h3>Naida Cosmétique</h3>
+          <div class="w-cols">
+            <p>Boutique en ligne d'une marque de cosmétiques et d'un spa de Lomé, du choix du soin jusqu'à la livraison ou au retrait en boutique.</p>
+            <ul class="facts">
+              <li>Catalogue par besoin et par gamme</li>
+              <li>Diagnostic de peau en cinq questions</li>
+              <li>Commande en ligne et suivi de la livraison</li>
+              <li>Site en français, anglais et espagnol</li>
+            </ul>
+          </div>
+          <span class="tech">Next.js · Supabase</span>
+          <div class="frame"><div class="bar"><i></i><i></i><i></i></div><img src="img/naida.jpg" alt="Page d'accueil de Naida Cosmétique" width="1200" height="750" loading="lazy"></div>
+        </article>
+
+        <article class="work">
+          <div class="w-top"><span class="label">Livraison</span><span class="status">En service</span></div>
+          <h3>Again</h3>
+          <p>Plateforme de commande et de livraison lancée à Anié : repas des restaurants partenaires, colis et courses.</p>
+            <ul class="facts">
+              <li>Suivi de la commande à chaque étape</li>
+              <li>Espaces livreur, restaurant et commerce</li>
+              <li>Gestion des tables en salle avec QR code</li>
+            </ul>
+          <span class="tech">JavaScript · Supabase · notifications push</span>
+          <div class="frame"><div class="bar"><i></i><i></i><i></i></div><img src="img/again.jpg" alt="Page d'accueil d'Again" width="1200" height="750" loading="lazy"></div>
+        </article>
+
         <article class="work">
           <div class="w-top"><span class="label">Événementiel</span><span class="status">En service</span></div>
-          <h3>Mavahi</h3>
-          <p>Billetterie en ligne pour les concerts, conférences et compétitions, avec paiement Mobile Money.</p>
-          <ul class="facts">
-            <li>Achat sans e-mail, billets retrouvés avec le numéro</li>
-            <li>Espaces organisateur et vendeur, contrôle à l'entrée</li>
-          </ul>
+          <h3>Tikeode</h3>
+          <p>Billetterie en ligne pour les concerts, conférences et compétitions, avec paiement Mobile Money. Anciennement Mavahi.</p>
+            <ul class="facts">
+              <li>Billet sur le téléphone, scanné à l'entrée</li>
+              <li>Espace organisateur avec suivi des ventes</li>
+              <li>Collectes de dons, vente de formations et de livres</li>
+            </ul>
           <span class="tech">Next.js · Supabase · FedaPay</span>
-          <div class="frame"><div class="bar"><i></i><i></i><i></i></div><img src="img/mavahi.jpg" alt="Page d'accueil de Mavahi" width="1200" height="750" loading="lazy"></div>
+          <div class="frame"><div class="bar"><i></i><i></i><i></i></div><img src="img/tikeode.jpg" alt="Page organisateurs de Tikeode" width="1200" height="750" loading="lazy"></div>
         </article>
 
         <article class="work">
-          <div class="w-top"><span class="label">Sport · Client</span><span class="status">En service</span></div>
-          <h3>Abou-Ossé</h3>
-          <p>Billetterie officielle d'un club de football de Division 2 pour les matchs au stade d'Anié.</p>
-          <ul class="facts">
-            <li>Calendrier des matchs et vente des places</li>
-            <li>Billets numériques, boutique et dons</li>
-          </ul>
+          <div class="w-top"><span class="label">Éducation</span><span class="status">En service</span></div>
+          <h3>Mémento</h3>
+          <p>Plateforme de révision à la maison pour les élèves, selon le programme togolais ou français. Les mathématiques sont les premières disponibles.</p>
+            <ul class="facts">
+              <li>Exercices avec indices et solution par étapes</li>
+              <li>Révisions reprogrammées pour mieux retenir</li>
+              <li>Espaces élève, parent, enseignant et école</li>
+            </ul>
           <span class="tech">Next.js · Supabase</span>
-          <div class="frame"><div class="bar"><i></i><i></i><i></i></div><img src="img/abouosse.jpg" alt="Page d'accueil de la billetterie Abou-Ossé" width="1200" height="750" loading="lazy"></div>
+          <div class="frame"><div class="bar"><i></i><i></i><i></i></div><img src="img/memento.jpg" alt="Page d'accueil de Mémento" width="1200" height="750" loading="lazy"></div>
         </article>
 
         <article class="work">
-          <div class="w-top"><span class="label">Restauration · Client</span><span class="status">En service</span></div>
-          <h3>CBK</h3>
-          <p>Commande de repas en ligne pour un restaurant d'Anié, de la carte jusqu'à la livraison.</p>
-          <ul class="facts">
-            <li>Menu, panier et application des livreurs</li>
-            <li>Points de fidélité et parrainage</li>
-          </ul>
-          <span class="tech">JavaScript · Supabase · notifications push</span>
-          <div class="frame"><div class="bar"><i></i><i></i><i></i></div><img src="img/cbk.jpg" alt="Page d'accueil du restaurant CBK" width="1200" height="750" loading="lazy"></div>
+          <div class="w-top"><span class="label">Sport · Formation</span><span class="status">En service</span></div>
+          <h3>Révisions arbitres</h3>
+          <p>Entraînement aux Lois du Jeu 2026/27 pour les candidats aux examens de grade d'arbitre. Outil non officiel, en accès libre.</p>
+            <ul class="facts">
+              <li>771 questions sur trois niveaux : District, Ligue, Fédéral</li>
+              <li>Séries de 20 questions chronométrées</li>
+              <li>Correction avec la loi et la page du livre</li>
+            </ul>
+          <span class="tech">React · Vite</span>
+          <div class="frame"><div class="bar"><i></i><i></i><i></i></div><img src="img/arbitres.jpg" alt="Choix du niveau dans Révisions arbitres" width="1200" height="750" loading="lazy"></div>
         </article>
 
         <article class="work">
-          <div class="w-top"><span class="label">BTP</span><span class="status">En service</span></div>
-          <h3>MrBokou</h3>
-          <p>Mise en relation des particuliers et des entreprises avec des artisans du bâtiment au Togo.</p>
-          <ul class="facts">
-            <li>Recherche d'artisan par métier et par ville</li>
-            <li>Artisans vérifiés, avis après chaque mission</li>
-          </ul>
-          <span class="tech">Next.js · Supabase</span>
-          <div class="frame"><div class="bar"><i></i><i></i><i></i></div><img src="img/mrbokou.jpg" alt="Page d'accueil de MrBokou" width="1200" height="750" loading="lazy"></div>
-        </article>
-
-        <article class="work">
-          <div class="w-top"><span class="label">ONG · Client</span><span class="status">En service</span></div>
+          <div class="w-top"><span class="label">ONG</span><span class="status">En service</span></div>
           <h3>Mon CDEJ</h3>
-          <p>Outil de travail interne qui organise la vie des équipes du CDEJ Togo.</p>
-          <ul class="facts">
-            <li>Hiérarchie, planning, évaluations et rapports</li>
-            <li>Activités de terrain validées par la hiérarchie</li>
-          </ul>
+          <p>Outil de travail des centres CDEJ du Togo, pensé d'abord pour le téléphone.</p>
+            <ul class="facts">
+              <li>Activités validées étape par étape</li>
+              <li>Groupes d'épargne, planning, évaluations et rapports</li>
+              <li>Suivi de la croissance et espace protégé pour les signalements</li>
+            </ul>
           <span class="tech">Next.js · Supabase</span>
           <div class="frame"><div class="bar"><i></i><i></i><i></i></div><img src="img/moncdej.jpg" alt="Page d'accueil de Mon CDEJ" width="1200" height="750" loading="lazy"></div>
         </article>
@@ -324,12 +345,36 @@ footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
           <div class="w-top"><span class="label">Commerce</span><span class="status">En service</span></div>
           <h3>ABEL</h3>
           <p>Application de gestion pour les commerçants, pensée pour le téléphone.</p>
-          <ul class="facts">
-            <li>Vente, caisse, stock, clients et bilan</li>
-            <li>Plusieurs magasins, abonnement par Mobile Money</li>
-          </ul>
+            <ul class="facts">
+              <li>Ventes, stock, crédits clients et bénéfice du jour</li>
+              <li>Plusieurs magasins, abonnement par Mobile Money</li>
+            </ul>
           <span class="tech">React · Supabase · FedaPay</span>
-          <div class="phone-stage"><div class="phone"><img src="img/abel.jpg" alt="Accueil de l'application ABEL sur téléphone" width="448" height="868" loading="lazy"></div></div>
+          <div class="phone-stage"><div class="phone"><img src="img/abel.jpg" alt="Accueil de l'application ABEL sur téléphone" width="896" height="1736" loading="lazy"></div></div>
+        </article>
+
+        <article class="work">
+          <div class="w-top"><span class="label">Sport · Client</span><span class="status">En service</span></div>
+          <h3>Abou-Ossé</h3>
+          <p>Billetterie officielle d'un club de football de Division 2 pour les matchs au stade d'Anié.</p>
+            <ul class="facts">
+              <li>Calendrier des matchs et vente des places</li>
+              <li>Billets numériques, boutique et dons</li>
+            </ul>
+          <span class="tech">Next.js · Supabase</span>
+          <div class="frame"><div class="bar"><i></i><i></i><i></i></div><img src="img/abouosse.jpg" alt="Page d'accueil de la billetterie Abou-Ossé" width="1200" height="750" loading="lazy"></div>
+        </article>
+
+        <article class="work">
+          <div class="w-top"><span class="label">BTP</span><span class="status">En service</span></div>
+          <h3>MrBokou</h3>
+          <p>Mise en relation des particuliers et des entreprises avec des artisans du bâtiment au Togo.</p>
+            <ul class="facts">
+              <li>Recherche d'artisan par métier et par ville</li>
+              <li>Artisans vérifiés, avis après chaque mission</li>
+            </ul>
+          <span class="tech">Next.js · Supabase</span>
+          <div class="frame"><div class="bar"><i></i><i></i><i></i></div><img src="img/mrbokou.jpg" alt="Page d'accueil de MrBokou" width="1200" height="750" loading="lazy"></div>
         </article>
       </div>
     </div>
@@ -341,13 +386,13 @@ footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
       <h2>Logiciels et nouveaux produits</h2>
       <p class="lead">Ces projets sont en développement. Démonstration possible sur demande.</p>
       <div class="dev-grid">
-        <article class="dev wide"><span class="k">Logiciel Windows · Sécurité</span><h3>VIGIE</h3><p>Pointage du personnel par reconnaissance faciale et surveillance des sites, sans connexion internet.</p><span class="status dev">En cours</span></article>
-        <article class="dev"><span class="k">Logiciel Windows · Mines</span><h3>AJV GEOINT</h3><p>Aide à la prospection minière et au repérage de l'orpaillage illégal : cartes, images satellites, données de terrain et de laboratoire.</p><span class="status dev">En cours</span></article>
-        <article class="dev"><span class="k">Paiement en ligne</span><h3>AJV Pay</h3><p>Passerelle de paiement Mobile Money pour les sites marchands, avec tableau de bord.</p><span class="status dev">En cours</span></article>
-        <article class="dev"><span class="k">Paiement · UEMOA</span><h3>AJV Card</h3><p>Carte de paiement liée à AJV Pay pour l'espace UEMOA.</p><span class="status dev">En cours</span></article>
-        <article class="dev"><span class="k">Trading · MetaTrader 5</span><h3>GOLD KILLER AI</h3><p>Robot de trading sur l'or et l'euro/dollar, avec plusieurs stratégies et un arrêt automatique en cas de pertes.</p><span class="status dev">En cours</span></article>
-        <article class="dev"><span class="k">Électronique</span><h3>Drone de cartographie</h3><p>Drones civils pour cartographier le terrain, puis pour la prospection avec un capteur embarqué.</p><span class="status dev">En cours</span></article>
-        <article class="dev wide"><span class="k">Communication</span><h3>Mairie d'Anié 1</h3><p>Affiches et supports de communication de la commune, réalisés à partir de vraies photos.</p><span class="status dev">En cours</span></article>
+        <article class="dev wide"><span class="k">Logiciel Windows · Sécurité</span><h3>VIGIE</h3><p>Pointage du personnel par reconnaissance faciale et surveillance des sites, sans connexion internet.</p><span class="status wip">En cours</span></article>
+        <article class="dev"><span class="k">Logiciel Windows · Mines</span><h3>AJV GEOINT</h3><p>Aide à la prospection minière et au repérage de l'orpaillage illégal : cartes, images satellites, données de terrain et de laboratoire.</p><span class="status wip">En cours</span></article>
+        <article class="dev"><span class="k">Paiement en ligne</span><h3>AJV Pay</h3><p>Passerelle de paiement Mobile Money : page de paiement, espace marchand et documentation pour les développeurs.</p><span class="status wip">En cours</span></article>
+        <article class="dev"><span class="k">Paiement · UEMOA</span><h3>AJV Card</h3><p>Carte de paiement liée à AJV Pay pour l'espace UEMOA.</p><span class="status wip">En cours</span></article>
+        <article class="dev"><span class="k">Trading · MetaTrader 5</span><h3>GOLD KILLER AI</h3><p>Robot de trading sur l'or qui suit la tendance, avec arrêt automatique en cas de pertes. À l'essai sur compte de démonstration.</p><span class="status wip">En cours</span></article>
+        <article class="dev"><span class="k">Électronique</span><h3>Drone de cartographie</h3><p>Drones civils pour cartographier le terrain, puis pour la prospection avec un capteur embarqué.</p><span class="status wip">En cours</span></article>
+        <article class="dev wide"><span class="k">Communication</span><h3>Mairie d'Anié 1</h3><p>Affiches et supports de communication de la commune, réalisés à partir de vraies photos.</p><span class="status wip">En cours</span></article>
       </div>
     </div>
   </section>
